@@ -1,0 +1,13 @@
+@use "reset";
+@use "variables";
+
+html, body, #root {
+  //height: 100%;
+  //margin: 0;
+
+  font-family: 'Roboto Flex', sans-serif ;
+}
+
+.no-scroll {
+  overflow: hidden;
+}

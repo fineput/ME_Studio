@@ -1,0 +1,55 @@
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+  gap: 8px;
+  margin-bottom: 16px;
+
+  input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+
+    &:checked ~ .checkmark {
+      background-color: white;
+      border-color: #E5E5E5;
+
+      &:after {
+        display: block;
+        border-color: #121F24;
+      }
+    }
+  }
+
+  .checkmark {
+    height: 18px;
+    width: 18px;
+    background-color: transparent;
+    border: 1.5px solid #D0D5DD;
+    border-radius: 3px;
+    position: relative;
+    transition: all 0.2s ease;
+
+    &:after {
+      content: "";
+      position: absolute;
+      display: none;
+      left: 5px;
+      top: 2px;
+      width: 4px;
+      height: 8px;
+      border: solid white;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+  }
+  .labelTexts {
+    color: #4E4E4E;
+    font-weight: 500;
+  }
+}
